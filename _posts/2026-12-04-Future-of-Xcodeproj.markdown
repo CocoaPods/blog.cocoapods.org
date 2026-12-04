@@ -19,7 +19,7 @@ They agreed that it makes sense and will be taking over maintenance soon.
 
 ## Xcodeproj transitioning to fastlane
 
-Concretely, the [Xcodeproj](https://github.com/CocoaPods/Xcodeproj) repo will move to the [fastlane GitHub org](https://github.com/fastlane), and we will be adding the fastlane team as maintainers of the Ruby gem. [Nanaimo](https://github.com/CocoaPods/nanaimo), the library that handles reading and writing the textual format used by `.xcodeproj` files, will move as well. Huge thanks to the fastlane folks for volunteering to serve as steward of this library going forward!
+Concretely, the [Xcodeproj](https://github.com/CocoaPods/Xcodeproj) repo will move to the [fastlane GitHub org](https://github.com/fastlane), and we will be adding the fastlane team as maintainers of the Ruby gem. [Nanaimo](https://github.com/CocoaPods/nanaimo), the library that handles reading and writing the textual format used by `.xcodeproj` files, will move as well. Huge thanks to the fastlane folks for volunteering to serve as steward of these libraries going forward!
 
 _Edit December 4 2026: Added note about Nanaimo moving as well._
 
